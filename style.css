@@ -1,0 +1,182 @@
+
+/*
+Theme Name: Nexora
+Theme URI: https://wordpress.org/
+Author: Nexora
+Description: A premium multipurpose WordPress block theme for modern stores and businesses.
+Version: 1.0.0
+Requires PHP: 7.4
+Text Domain: nexora
+*/
+
+/* =================================
+   NEXORA DESIGN SYSTEM
+================================= */
+
+:root {
+  --nexora-primary: #6C5CE7;
+  --nexora-secondary: #14B8A6;
+  --nexora-dark: #111827;
+  --nexora-text: #374151;
+  --nexora-muted: #6B7280;
+  --nexora-light: #F8FAFC;
+  --nexora-white: #FFFFFF;
+  --nexora-border: #E5E7EB;
+
+  --nexora-container: 1320px;
+  --nexora-radius: 14px;
+
+  --nexora-font-body: "Inter", "Noto Sans Bengali", sans-serif;
+}
+
+/* =================================
+   GLOBAL RESET
+================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--nexora-font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--nexora-text);
+  background: var(--nexora-white);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--nexora-primary);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+a:hover {
+  color: var(--nexora-secondary);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* =================================
+   HEADINGS
+================================= */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--nexora-dark);
+  font-weight: 700;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: clamp(30px, 3vw, 42px);
+  line-height: 1.15;
+}
+
+h3 {
+  font-size: clamp(26px, 2.5vw, 32px);
+  line-height: 1.2;
+}
+
+h4 {
+  font-size: 26px;
+  line-height: 1.3;
+}
+
+h5 {
+  font-size: 21px;
+}
+
+h6 {
+  font-size: 18px;
+}
+
+/* =================================
+   CONTAINER
+================================= */
+
+.nexora-container {
+  width: min(
+    calc(100% - 64px),
+    var(--nexora-container)
+  );
+  margin-inline: auto;
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+.nexora-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 24px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: var(--nexora-primary);
+  color: var(--nexora-white);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.nexora-button:hover {
+  background: var(--nexora-dark);
+  color: var(--nexora-white);
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+
+  .nexora-container {
+    width: calc(100% - 32px);
+  }
+
+  h4 {
+    font-size: 22px;
+  }
+
+  h5 {
+    font-size: 19px;
+  }
+
+  h6 {
+    font-size: 17px;
+  }
+
+  .nexora-button {
+    min-height: 46px;
+    padding: 11px 20px;
+  }
+}
