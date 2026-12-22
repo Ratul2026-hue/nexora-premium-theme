@@ -1,0 +1,144 @@
+
+{
+  "$schema": "https://schemas.wp.org/wp/6.8/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "840px",
+      "wideSize": "1320px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "primary",
+          "name": "Nexora Primary",
+          "color": "#6C5CE7"
+        },
+        {
+          "slug": "secondary",
+          "name": "Nexora Secondary",
+          "color": "#14B8A6"
+        },
+        {
+          "slug": "dark",
+          "name": "Nexora Dark",
+          "color": "#111827"
+        },
+        {
+          "slug": "light",
+          "name": "Nexora Light",
+          "color": "#F8FAFC"
+        },
+        {
+          "slug": "white",
+          "name": "White",
+          "color": "#FFFFFF"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "Inter, sans-serif",
+          "slug": "inter",
+          "name": "Inter"
+        },
+        {
+          "fontFamily": "\"Noto Sans Bengali\", sans-serif",
+          "slug": "noto-sans-bengali",
+          "name": "Noto Sans Bengali"
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "small",
+          "name": "Small",
+          "size": "14px"
+        },
+        {
+          "slug": "medium",
+          "name": "Medium",
+          "size": "16px"
+        },
+        {
+          "slug": "large",
+          "name": "Large",
+          "size": "22px"
+        },
+        {
+          "slug": "x-large",
+          "name": "Extra Large",
+          "size": "32px"
+        },
+        {
+          "slug": "xx-large",
+          "name": "Huge",
+          "size": "42px"
+        }
+      ]
+    },
+    "spacing": {
+      "units": [
+        "px",
+        "rem",
+        "%",
+        "vw",
+        "vh"
+      ]
+    },
+    "border": {
+      "radius": true
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#FFFFFF",
+      "text": "#374151"
+    },
+    "typography": {
+      "fontFamily": "Inter, sans-serif",
+      "fontSize": "16px",
+      "lineHeight": "1.7"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontWeight": "700",
+          "lineHeight": "1.2"
+        },
+        "color": {
+          "text": "#111827"
+        }
+      },
+      "button": {
+        "border": {
+          "radius": "8px"
+        },
+        "color": {
+          "background": "#6C5CE7",
+          "text": "#FFFFFF"
+        },
+        "typography": {
+          "fontSize": "15px",
+          "fontWeight": "600"
+        },
+        "spacing": {
+          "padding": {
+            "top": "12px",
+            "bottom": "12px",
+            "left": "24px",
+            "right": "24px"
+          }
+        }
+      },
+      "link": {
+        "color": {
+          "text": "#6C5CE7"
+        }
+      }
+    }
+  }
+}
