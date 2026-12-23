@@ -1,41 +1,151 @@
 
 <!-- wp:template-part {"slug":"header","tagName":"header"} /-->
 
-<!-- wp:group {"tagName":"main","layout":{"type":"constrained","contentSize":"840px","wideSize":"1320px"}} -->
-<main class="wp-block-group">
+<!-- wp:group {"align":"full","style":{"color":{"background":"#111827","text":"#FFFFFF"},"spacing":{"padding":{"top":"100px","bottom":"100px","left":"24px","right":"24px"}}},"layout":{"type":"constrained","wideSize":"1320px"}} -->
+<div class="wp-block-group alignfull has-text-color has-background" style="color:#FFFFFF;background-color:#111827;padding:100px 24px">
 
-    <!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"80px","bottom":"80px"}}},"layout":{"type":"constrained"}} -->
-    <div class="wp-block-group alignwide" style="padding-top:80px;padding-bottom:80px">
+    <!-- wp:paragraph {"align":"center","style":{"color":{"text":"#A78BFA"},"typography":{"fontWeight":"600","letterSpacing":"2px"}}} -->
+    <p class="has-text-align-center" style="color:#A78BFA;font-weight:600;letter-spacing:2px">WELCOME TO NEXORA</p>
+    <!-- /wp:paragraph -->
 
-        <!-- wp:heading {"level":1,"textAlign":"center"} -->
-        <h1 class="wp-block-heading has-text-align-center">Welcome to Nexora</h1>
-        <!-- /wp:heading -->
+    <!-- wp:heading {"textAlign":"center","level":1,"style":{"typography":{"fontSize":"clamp(38px,6vw,68px)","fontWeight":"700","lineHeight":"1.15"}}} -->
+    <h1 class="wp-block-heading has-text-align-center" style="font-size:clamp(38px,6vw,68px);font-weight:700;line-height:1.15">Build Your Dream Website With Nexora</h1>
+    <!-- /wp:heading -->
 
-        <!-- wp:paragraph {"align":"center","fontSize":"large"} -->
-        <p class="has-text-align-center has-large-font-size">Build your business with a modern, flexible and powerful WordPress theme.</p>
-        <!-- /wp:paragraph -->
+    <!-- wp:paragraph {"align":"center","style":{"color":{"text":"#D1D5DB"},"typography":{"fontSize":"19px"}}} -->
+    <p class="has-text-align-center" style="color:#D1D5DB;font-size:19px">A modern, powerful and flexible WordPress theme for businesses, online stores and creative brands.</p>
+    <!-- /wp:paragraph -->
+
+    <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+    <div class="wp-block-buttons">
+        <!-- wp:button {"backgroundColor":"vivid-purple","textColor":"white","style":{"border":{"radius":"10px"},"spacing":{"padding":{"top":"16px","bottom":"16px","left":"30px","right":"30px"}}}} -->
+        <div class="wp-block-button"><a class="wp-block-button__link has-white-color has-vivid-purple-background-color has-text-color has-background wp-element-button" href="#features" style="border-radius:10px;padding:16px 30px">Explore Features</a></div>
+        <!-- /wp:button -->
+
+        <!-- wp:button {"textColor":"white","className":"is-style-outline","style":{"border":{"radius":"10px"}}} -->
+        <div class="wp-block-button is-style-outline"><a class="wp-block-button__link has-white-color has-text-color wp-element-button" href="#about" style="border-radius:10px">Discover Nexora</a></div>
+        <!-- /wp:button -->
+    </div>
+    <!-- /wp:buttons -->
+
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"80px","bottom":"30px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignwide" style="padding-top:80px;padding-bottom:30px" id="features">
+
+    <!-- wp:heading {"textAlign":"center","level":2} -->
+    <h2 class="wp-block-heading has-text-align-center">Everything You Need to Grow</h2>
+    <!-- /wp:heading -->
+
+    <!-- wp:paragraph {"align":"center","style":{"color":{"text":"#6B7280"}}} -->
+    <p class="has-text-align-center" style="color:#6B7280">Powerful tools and flexible layouts to build your next great website.</p>
+    <!-- /wp:paragraph -->
+
+    <!-- wp:columns {"style":{"spacing":{"margin":{"top":"40px"}}}} -->
+    <div class="wp-block-columns" style="margin-top:40px">
+
+        <!-- wp:column -->
+        <div class="wp-block-column">
+            <!-- wp:group {"style":{"border":{"radius":"14px","width":"1px","color":"#E5E7EB"},"spacing":{"padding":"28px"}},"layout":{"type":"constrained"}} -->
+            <div class="wp-block-group" style="border-color:#E5E7EB;border-width:1px;border-radius:14px;padding:28px">
+                <!-- wp:heading {"level":3} -->
+                <h3 class="wp-block-heading">Modern Design</h3>
+                <!-- /wp:heading -->
+                <!-- wp:paragraph -->
+                <p>Beautiful layouts and elegant design for a professional online presence.</p>
+                <!-- /wp:paragraph -->
+            </div>
+            <!-- /wp:group -->
+        </div>
+        <!-- /wp:column -->
+
+        <!-- wp:column -->
+        <div class="wp-block-column">
+            <!-- wp:group {"style":{"border":{"radius":"14px","width":"1px","color":"#E5E7EB"},"spacing":{"padding":"28px"}},"layout":{"type":"constrained"}} -->
+            <div class="wp-block-group" style="border-color:#E5E7EB;border-width:1px;border-radius:14px;padding:28px">
+                <!-- wp:heading {"level":3} -->
+                <h3 class="wp-block-heading">Fully Responsive</h3>
+                <!-- /wp:heading -->
+                <!-- wp:paragraph -->
+                <p>A flexible experience across mobile phones, tablets and desktops.</p>
+                <!-- /wp:paragraph -->
+            </div>
+            <!-- /wp:group -->
+        </div>
+        <!-- /wp:column -->
+
+        <!-- wp:column -->
+        <div class="wp-block-column">
+            <!-- wp:group {"style":{"border":{"radius":"14px","width":"1px","color":"#E5E7EB"},"spacing":{"padding":"28px"}},"layout":{"type":"constrained"}} -->
+            <div class="wp-block-group" style="border-color:#E5E7EB;border-width:1px;border-radius:14px;padding:28px">
+                <!-- wp:heading {"level":3} -->
+                <h3 class="wp-block-heading">Easy Customization</h3>
+                <!-- /wp:heading -->
+                <!-- wp:paragraph -->
+                <p>Customize your website colors, typography and layouts with ease.</p>
+                <!-- /wp:paragraph -->
+            </div>
+            <!-- /wp:group -->
+        </div>
+        <!-- /wp:column -->
 
     </div>
-    <!-- /wp:group -->
+    <!-- /wp:columns -->
 
-    <!-- wp:query {"query":{"perPage":10,"postType":"post","order":"desc","orderBy":"date"},"displayLayout":{"type":"list"}} -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"color":{"background":"#F8FAFC"},"spacing":{"padding":{"top":"75px","bottom":"75px","left":"24px","right":"24px"}}},"layout":{"type":"constrained","wideSize":"1320px"}} -->
+<div class="wp-block-group alignfull has-background" style="background-color:#F8FAFC;padding:75px 24px" id="about">
+
+    <!-- wp:heading {"textAlign":"center","level":2} -->
+    <h2 class="wp-block-heading has-text-align-center">One Theme. Endless Possibilities.</h2>
+    <!-- /wp:heading -->
+
+    <!-- wp:paragraph {"align":"center"} -->
+    <p class="has-text-align-center">Create business websites, online stores, blogs, portfolios and more with Nexora.</p>
+    <!-- /wp:paragraph -->
+
+    <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+    <div class="wp-block-buttons">
+        <!-- wp:button {"backgroundColor":"vivid-purple","textColor":"white","style":{"border":{"radius":"10px"}}} -->
+        <div class="wp-block-button"><a class="wp-block-button__link has-white-color has-vivid-purple-background-color has-text-color has-background wp-element-button" href="/shop/" style="border-radius:10px">Explore Your Possibilities</a></div>
+        <!-- /wp:button -->
+    </div>
+    <!-- /wp:buttons -->
+
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"75px","bottom":"75px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignwide" style="padding-top:75px;padding-bottom:75px">
+
+    <!-- wp:heading {"level":2,"textAlign":"center"} -->
+    <h2 class="wp-block-heading has-text-align-center">Latest Articles</h2>
+    <!-- /wp:heading -->
+
+    <!-- wp:query {"query":{"perPage":3,"postType":"post","order":"desc","orderBy":"date"},"displayLayout":{"type":"flex","columns":3}} -->
     <div class="wp-block-query">
 
         <!-- wp:post-template -->
-            <!-- wp:post-title {"isLink":true} /-->
-            <!-- wp:post-excerpt /-->
+            <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16:9"} /-->
+            <!-- wp:post-title {"isLink":true,"level":3} /-->
+            <!-- wp:post-date /-->
+            <!-- wp:post-excerpt {"moreText":"Read More","excerptLength":18} /-->
         <!-- /wp:post-template -->
 
         <!-- wp:query-no-results -->
             <!-- wp:paragraph -->
-            <p>No posts found.</p>
+            <p>Our latest articles will appear here.</p>
             <!-- /wp:paragraph -->
         <!-- /wp:query-no-results -->
 
     </div>
     <!-- /wp:query -->
 
-</main>
+</div>
 <!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
+
